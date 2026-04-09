@@ -5,20 +5,26 @@ Data and code for "On the calculation of the radiobiological effect of radiolyti
 CODE – MATLAB FUNCTIONS
 
 calculate_SF_ROD_hom.m
+
 INFO: function computing the effect of ROD on the surviving fraction SF for homogeneously oxygenated cells, by using different methods (1, 2, 3, 5). See body of the function for further info.
 
 calculate_SF_ROD_hom_Zhu.m
+
 INFO: function computing the effect of ROD on the surviving fraction SF for homogeneously oxygenated cells, by using Zhu's et al method (method 4). See body of the function for further info.
 
 calculate_SF_ROD_het.m
+
 INFO: function computing the effect of ROD on the surviving fraction SF for heterogeneous oxygen distribution, by using different methods (1, 2, 3, 5). See body of the function for further info.
 
 calculateSF.m
+
 INFO: Auxiliary function. Evaluates the surviving fraction including OERs. See body of the function for further info.
 
 ponderation.m
+
 INFO: Auxiliary function for the heterogeneous case. Averages a variable in the Finite Element Method (FEM) domain taking into account the the different weight of each node (triangle area). See body of the function and González-Crespo et al PMB 2024 for further info.
     
+
 
 
 
